@@ -1,5 +1,12 @@
 # Rogue Helper
 
+[![Latest release](https://img.shields.io/github/v/release/boudou/roguehelper)](https://github.com/boudou/roguehelper/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/boudou/roguehelper/total)](https://github.com/boudou/roguehelper/releases)
+[![CI](https://github.com/boudou/roguehelper/actions/workflows/ci.yml/badge.svg)](https://github.com/boudou/roguehelper/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/boudou/roguehelper/blob/main/LICENSE)
+
+**[Download the latest release](https://github.com/boudou/roguehelper/releases/latest)**
+
 Rogue Helper is an addon for rogues on **WoW Forever**. It shows the next ability to press as one icon and puts a gold border on that ability's action button. It does not press anything: the game does not let an addon cast spells, so the press stays yours.
 
 The rotation is built from your **active talents**, so it follows a spec switch. It uses your combo points, your energy, the target's health, your cooldowns and the time left on Garrote, Rupture and Slice and Dice.
