@@ -60,6 +60,20 @@ The macro in the game holds another text than the list wants: you changed it, or
 - `RH Riposte` is experimental. See [Macros](Macros).
 - A macro with two `/cast` lines does not fall through to the second line while the first ability is on cooldown. That is the game, not the addon.
 
+## After a spec switch free buttons fill up with spells
+
+That is the game, not the addon. The game puts every spell that becomes known on the first free action button, and a spec switch makes the talents' spells known again. The addon fills buttons only when you press "Fill the bars".
+
+To stop the game doing it, type this once on that character:
+
+```
+/console AutoPushSpellToActionBar 0
+```
+
+A spell learned at a trainer then no longer lands on a bar by itself: drag it from the spellbook. `/console AutoPushSpellToActionBar 1` switches it back on.
+
+From 0.6.7 the addon says a second line after a spec switch when the game placed spells, and `/rh check` and `/rh status` tell whether the setting is on.
+
 ## After a spec switch a button casts nothing
 
 Press "Fill the bars" once on each talent set. See [Two Talent Sets](Two-Talent-Sets).
