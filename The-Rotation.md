@@ -16,9 +16,23 @@ With the default settings:
 8. **Rupture** - when it is not on the target, at 4+ points.
 9. **Ghostly Strike** - under 5 points, when Garrote has 4 seconds or less left.
 10. **Hemorrhage** - under 5 points; saved up when Garrote is about to need Ghostly Strike.
-11. Two "wait" rules: hold energy when Ghostly Strike is next, and wait for Death Mark at 5 points with nothing else ready.
+11. A "wait" rule: hold energy when Ghostly Strike is next.
+12. **Hemorrhage** - at 5 points with nothing else ready and 75 or more energy, so the energy does not run over (since 0.6.6).
+13. A "wait" rule: wait for Death Mark at 5 points with nothing else ready.
 
-Two rules are off until you tick them: **Preparation** (when the cooldowns it resets are all spent, at 85 or less energy; it sits between rules 4 and 5) and **Vanish to Garrote again**.
+With the talent Improved Slice and Dice there is one more rule, between 8 and 9: **Slice and Dice** when it is not up, from 1 point (since 0.6.6). Without the talent it is off on this build and can be ticked.
+
+Three rules are off until you tick them, because when to spend a cooldown is your call:
+
+- **Preparation**: when Ghostly Strike, Premeditation, Shank and the other cooldowns it resets are all spent, Rupture is on the target, and energy is at 75 or less. It sits between rules 4 and 5.
+- **Vanish to Garrote again.**
+- **Premeditation also in a fight** (since 0.6.6): at 3 or fewer points, between rules 5 and 6. The simulator does it; in the game it has not been tried yet.
+
+## Where the rules come from
+
+The list follows the rogue priority list of [WoWSims Forever](https://github.com/wowsims/forever), the open simulator for this game ([in the browser](https://www.wowsims.com/forever/rogue/dps/)). Thank you to its authors. One fight of each of the simulator's rogue presets is replayed through the helper's list; the counts and what differs on purpose are in the [README](https://github.com/boudou/roguehelper#status) and in [docs/REFERENCES.md](https://github.com/boudou/roguehelper/blob/main/docs/REFERENCES.md).
+
+The helper differs from the simulator in two ways. It leaves the cooldowns to you (Blade Flurry, Adrenaline Rush, Vanish, Preparation: each has a tick, all off at first). And it has rules for a target's last seconds, below.
 
 ## A target that will die soon
 
@@ -27,7 +41,7 @@ Death Mark pays out 6 seconds after the cast and nothing if the target dies firs
 - **The last 10 seconds:** no Garrote out of stealth, no Ghostly Strike for it, no Rupture. Eviscerate takes Rupture's place. Death Mark is still cast: it has time to pay out.
 - **The last 7 seconds:** no Death Mark. Eviscerate from 3 points.
 
-On the other builds: Combat stops Slice and Dice in the last 9 seconds and spends from 2 points in the last 6; Assassination stops Slice and Dice in the last 14.
+On the other builds: Combat stops Slice and Dice in the last 9 seconds and spends from 3 points in the last 6; Assassination stops Slice and Dice in the last 14.
 
 ### How it knows the seconds
 
@@ -44,7 +58,7 @@ The game hides the target's health from addons and never says how long a target 
 Every number in the list is a setting on the Rotation tab.
 
 - **White lines** belong to the build shown. A tick changed on Subtlety does not show on Combat. "Defaults for this build" resets them.
-- **Blue lines** are the same on every build and are stored once: Premeditation, Ghostly Strike for Garrote, Shank, Riposte, Expose Armor, Vanish, Preparation, Blade Flurry, Adrenaline Rush, Cold Blood, "Fight length", "No bleeds in the last" and "Rules by the time the target has left". "Shared defaults" resets them.
+- **Blue lines** are the same on every build and are stored once: Premeditation, Ghostly Strike for Garrote, Shank, Riposte, Expose Armor, Vanish, Preparation, Premeditation in a fight, Blade Flurry, Adrenaline Rush, Cold Blood, "Fight length", "No bleeds in the last" and "Rules by the time the target has left". "Shared defaults" resets them.
 
 | Setting | What it does |
 | --- | --- |
@@ -53,6 +67,8 @@ Every number in the list is a setting on the Rotation tab.
 | No bleeds in the last | The 10 seconds above. 0 switches the rule off. |
 | Finish in the last | The 7 seconds above. 0 switches the rule off. |
 | Preparation | Off at first. |
+| Premeditation ... also in a fight | Off at first. The line is there when Premeditation is ticked. |
+| Slice and Dice | On a Death Mark build: on with the talent Improved Slice and Dice, off without it. On the other builds: on. |
 | Vanish to Garrote again | Off at first. |
 | Blade Flurry, Adrenaline Rush | Off at first: when to use them is your call (more than one target, a burst). Tick them to have them in the list. Their buttons are still in the [Bars and Keys](Bars-and-Keys) proposal. |
 | Cold Blood | Before Eviscerate. On at first. |

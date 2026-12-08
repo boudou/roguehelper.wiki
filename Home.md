@@ -11,6 +11,8 @@ Rogue Helper is an addon for rogues on **WoW Forever**. It shows the next abilit
 
 The rotation is built from your **active talents**, so it follows a spec switch. It uses your combo points, your energy, the target's health, your cooldowns and the time left on Garrote, Rupture and Slice and Dice.
 
+The rules follow the rogue priority list of [WoWSims Forever](https://github.com/wowsims/forever), the open simulator for this game. **Thank you to its authors**: the helper is checked against a fight of each of their rogue presets.
+
 **It was made for Subtlety with Death Mark first.** Combat swords has been played for a few fights. Assassination, Combat daggers and plain Hemorrhage have rules too, taken from the simulator and from guides, but nobody has played them with the addon yet.
 
 ## Quick start
