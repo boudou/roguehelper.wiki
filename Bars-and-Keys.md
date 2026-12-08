@@ -17,6 +17,15 @@ You do not need this tab to use the helper. The icon and the gold border work wi
 - The record of what was there is saved per character, the bars also per talent set. `/rh reset` does not clear it.
 - What a button held leaves the bar; no macro is deleted. A button holding something the addon could not put back (a mount, an equipment set) is left as it is.
 
+## The game's own setting: new spells on free buttons
+
+At the bottom of the tab (from 0.6.8) is a tick, "The game puts new spells on free buttons". It is a setting of the game itself, shown here so that you can find it.
+
+- **Ticked** (the game's default): every spell that becomes known lands on the first free action button. A switch to your other talents makes their spells known again, so buttons you emptied fill up.
+- **Unticked:** free buttons stay free. A spell learned at a trainer then has to be dragged from the spellbook.
+
+The tick shows what the game says, and the addon changes the setting only when you click it, never in combat. It is the same setting as `/console AutoPushSpellToActionBar 0` (off) and `1` (on).
+
 ## Choosing what changes
 
 - **Untick a line** to leave that button and its key alone. The ticks are kept for each talent set on its own.

@@ -64,13 +64,13 @@ The macro in the game holds another text than the list wants: you changed it, or
 
 That is the game, not the addon. The game puts every spell that becomes known on the first free action button, and a spec switch makes the talents' spells known again. The addon fills buttons only when you press "Fill the bars".
 
-To stop the game doing it, type this once on that character:
+To stop the game doing it, untick "The game puts new spells on free buttons" at the bottom of the "Bars and keys" tab (`/rh bars`, from 0.6.8), or type:
 
 ```
 /console AutoPushSpellToActionBar 0
 ```
 
-A spell learned at a trainer then no longer lands on a bar by itself: drag it from the spellbook. `/console AutoPushSpellToActionBar 1` switches it back on.
+Both switch the same setting of the game. A spell learned at a trainer then no longer lands on a bar by itself: drag it from the spellbook. Tick the line again, or type `/console AutoPushSpellToActionBar 1`, to switch it back on.
 
 From 0.6.7 the addon says a second line after a spec switch when the game placed spells, and `/rh check` and `/rh status` tell whether the setting is on.
 
