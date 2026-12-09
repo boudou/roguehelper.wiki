@@ -44,8 +44,8 @@ A click with nothing chosen does nothing.
 
 | Where | What it shows |
 | --- | --- |
-| The picture | The first button: the choice of the plain click. The stone button: its stone. |
-| Top | The time left of that button's own part: the poison on the first button, the stone on the stone button. Yellow under five minutes, a red "none" when that part is not on the weapon. |
+| The picture | The first button: the choice of the plain click. The stone button: its stone. In colour when that part is on the weapon. Grey, with a thin red bar along the top, when it is not (up to version 0.7.1 a red "none" stood there). Grey too when the bags hold none of it. |
+| Top | The time left of that button's own part: the poison on the first button, the stone on the stone button. Yellow under five minutes. |
 | Bottom left | The charges of the poison. |
 | Bottom right | How many you carry. A red 0 when the bags hold none. |
 | A red "!" on the left | One of the three clicks of that first button is set to something the bags do not hold. |
@@ -77,4 +77,4 @@ With both addons on there are two sets of buttons. Switch Easy Poisons off in th
 
 Recorded in the game: a click and a Shift + click put the item on the weapon and the count in the bags drops by one; a poison and a stone sit on one weapon together; the game's own call then tells an addon about the poison only, and the weapon's tooltip names both. The addon reads both.
 
-Not seen in the game yet: the four buttons in a row (version 0.6.9), the two rows (0.7.1), Ctrl + click, a weightstone (its name on the weapon is a guess until then), and what the game tells in combat with something on the weapon. A click right after another one can do nothing: the first is still being put on. If a button tells something else than your weapon carries, please [report it](https://github.com/boudou/roguehelper/issues/new?template=bug_report.md).
+Seen in the game: the four buttons in a row and in two rows. Not seen yet: what each button tells with a poison and a stone on one weapon, the grey picture with the red bar (version 0.7.2), Ctrl + click, a weightstone (its name on the weapon is a guess until then), and what the game tells in combat with something on the weapon. A click right after another one can do nothing: the first is still being put on. If a button tells something else than your weapon carries, please [report it](https://github.com/boudou/roguehelper/issues/new?template=bug_report.md).

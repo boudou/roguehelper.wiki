@@ -1,6 +1,6 @@
 # Status
 
-What is checked, what was seen in the game, and what is still a guess. The newest version is 0.7.1; the [changelog](https://github.com/boudou/roguehelper/blob/main/CHANGELOG.md) has every version.
+What is checked, what was seen in the game, and what is still a guess. The newest version is 0.7.2, which is also the [latest release](https://github.com/boudou/roguehelper/releases/latest); the [changelog](https://github.com/boudou/roguehelper/blob/main/CHANGELOG.md) has every version.
 
 ## Checked offline
 
@@ -18,7 +18,7 @@ December 2026, Subtlety with Death Mark, alone and in a party; a few fights on C
 - "Fill the bars" and "Set the keys" on both talent sets; each talent set has its own bars.
 - `RH Riposte` works: Riposte after a parry, the builder when there is no Riposte to cast.
 - The game adds a line end after the last line of every macro; the Macros tab does not count that as a difference.
-- The weapon buttons keep their place and their choices and count the bags. A click and a Shift + click put the poison or the stone on the weapon. A poison and a stone sit on one weapon together.
+- The weapon buttons keep their place and their choices and count the bags. A click and a Shift + click put the poison or the stone on the weapon. A poison and a stone sit on one weapon together. The four buttons are drawn in a row and, with the tick, in two rows.
 - The settings window takes the Modern and EllesmereUI looks.
 - The game's own setting that puts new spells on free buttons, switched off, stops the bars from filling after a talent switch.
 
@@ -43,7 +43,7 @@ What is left is known and listed in [docs/REFERENCES.md](https://github.com/boud
 The full list is [docs/TESTING.md](https://github.com/boudou/roguehelper/blob/main/docs/TESTING.md). In short:
 
 - the [aggro gauge](Aggro-Gauge) on nameplates (0.7.0): it runs and says why a nameplate has none, the rest is not seen: the distances, the colours, the threat in a group, and the shorter distance in stealth (0.7.1);
-- the four weapon buttons in a row and what each tells (0.6.9), in two rows (0.7.1), Ctrl + click on one;
+- what each of the four weapon buttons tells with a poison and a stone on one weapon (0.6.9), the grey picture with the red bar for a weapon with nothing on it (0.7.2), Ctrl + click on a button;
 - the tick for the game's setting on the "Bars and keys" tab;
 - the rename of an old macro, and the two "Put ... back" buttons;
 - whether the icon changes at the right moment near the end of a fight.

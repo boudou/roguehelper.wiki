@@ -82,7 +82,7 @@ Press "Fill the bars" once on each talent set. See [Two Talent Sets](Two-Talent-
 
 - Hold the mouse over it. It lists what each click is set to and how many you carry. Red means the bags hold none; a red "!" on the button means the same.
 - A click right after another one can do nothing: the first item is still being put on. Wait for it and click again.
-- A red "none" on a stone button means no stone is on that weapon; the poison is on the button beside it. To have two buttons instead of four, untick "Show sharpening stones" on the Poisons tab.
+- A grey stone button with a red bar along its top (a red "none" up to version 0.7.1) means no stone is on that weapon; the poison is on the button beside it. To have two buttons instead of four, untick "Show sharpening stones" on the Poisons tab.
 - In combat the game does not let the addon change the button. A choice changed in a fight counts when the fight is over.
 - A sharpening stone on a mace, or a weightstone on a sword, is refused by the game.
 
