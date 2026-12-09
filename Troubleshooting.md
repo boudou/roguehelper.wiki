@@ -57,7 +57,7 @@ The macro in the game holds another text than the list wants: you changed it, or
 ## A macro does nothing
 
 - `RH Ghostly` is a cast sequence: the first press is Ghostly Strike, the second Garrote. It starts again after 8 seconds without a press, at a target change and when the fight ends.
-- `RH Riposte` is experimental. See [Macros](Macros).
+- `RH Riposte` casts Riposte only right after you parried; at every other press it casts the builder. See [Macros](Macros).
 - A macro with two `/cast` lines does not fall through to the second line while the first ability is on cooldown. That is the game, not the addon.
 
 ## After a spec switch free buttons fill up with spells

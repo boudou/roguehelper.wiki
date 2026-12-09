@@ -1,6 +1,6 @@
 # Status
 
-What is checked, what was seen in the game, and what is still a guess. The version on `main` is 0.6.9; the [changelog](https://github.com/boudou/roguehelper/blob/main/CHANGELOG.md) has every version.
+What is checked, what was seen in the game, and what is still a guess. The version on `main` is 0.6.10; the [changelog](https://github.com/boudou/roguehelper/blob/main/CHANGELOG.md) has every version.
 
 ## Checked offline
 
@@ -16,7 +16,7 @@ December 2026, Subtlety with Death Mark, alone and in a party; a few fights on C
 - In stealth the main bar swaps to its own set of buttons, and the gold border follows.
 - The `RH Ghostly` cast sequence: the first press casts Ghostly Strike, the next Garrote.
 - "Fill the bars" and "Set the keys" on both talent sets; each talent set has its own bars.
-- `RH Riposte` casts the builder when there is no Riposte to cast.
+- `RH Riposte` works: Riposte after a parry, the builder when there is no Riposte to cast.
 - The game adds a line end after the last line of every macro; the Macros tab does not count that as a difference.
 - The weapon buttons keep their place and their choices and count the bags. A click and a Shift + click put the poison or the stone on the weapon. A poison and a stone sit on one weapon together.
 - The settings window takes the Modern and EllesmereUI looks.
@@ -45,7 +45,6 @@ The full list is [docs/TESTING.md](https://github.com/boudou/roguehelper/blob/ma
 - the four weapon buttons in a row and what each tells (0.6.9), Ctrl + click on one;
 - the tick for the game's setting on the "Bars and keys" tab;
 - the rename of an old macro, and the two "Put ... back" buttons;
-- Riposte itself from `RH Riposte`;
 - whether the icon changes at the right moment near the end of a fight.
 
 If you try one of these, an [issue](https://github.com/boudou/roguehelper/issues/new?template=bug_report.md) that says what you saw is welcome, also when it simply worked.

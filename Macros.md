@@ -13,11 +13,11 @@ The Macros tab (`/rh macros`) lists macros that fit your spells.
 | `RH Garrote+`, `RH Cheap Shot+`, `RH Ambush+` | The same opener with Premeditation first (only with the talent and the option ticked). | Plain |
 | `RH Ghostly Ctrl` | Ghostly Strike; hold Ctrl for Garrote. | Plain |
 | `RH Ghostly` | Ghostly Strike on the first press, Garrote on the second. | Works in game |
-| `RH Riposte` | Riposte when a parry allows it, otherwise the builder. | Experimental |
+| `RH Riposte` | Riposte when a parry allows it, otherwise the builder. | Works in game |
 | `RH Cold Blood` | Cold Blood and Eviscerate in one press. | Plain |
 | `RH Stealth`, `RH Vanish`, `RH Kick` | Small quality-of-life versions. | Plain |
 
-"Experimental" means the macro is not confirmed in game. For `RH Riposte` the builder line works; a Riposte cast from it has not been seen yet.
+The Macros tab marks a macro "(experimental)" while it is not confirmed in game. None is marked now: `RH Riposte` lost the mark in 0.6.10, after it was reported working.
 
 ## What a macro cannot do
 
