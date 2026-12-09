@@ -15,6 +15,10 @@ On this game a weapon can carry a poison and a stone together. That is why each 
 
 They start in the middle of the screen, just under the icon. Untick "Lock the buttons" on the Poisons tab to drag them by the strip above them. The size is on the tab too.
 
+## Two rows instead of one
+
+Tick **"Stones under the poisons"** on the Poisons tab (from version 0.7.1). Each stone button then sits under the poison button of its weapon: two rows of two. The poison buttons stay where they are; unticked, the stone buttons go back to their right.
+
 ## Two buttons instead of four
 
 Untick **"Show sharpening stones"** on the Poisons tab (`/rh poisons`). The two stone buttons go away and the first two stay exactly where they are. You can still put a stone on Shift + click or Ctrl + click of the first two.
@@ -73,4 +77,4 @@ With both addons on there are two sets of buttons. Switch Easy Poisons off in th
 
 Recorded in the game: a click and a Shift + click put the item on the weapon and the count in the bags drops by one; a poison and a stone sit on one weapon together; the game's own call then tells an addon about the poison only, and the weapon's tooltip names both. The addon reads both.
 
-Not seen in the game yet: the four buttons in a row (version 0.6.9), Ctrl + click, a weightstone (its name on the weapon is a guess until then), and what the game tells in combat with something on the weapon. A click right after another one can do nothing: the first is still being put on. If a button tells something else than your weapon carries, please [report it](https://github.com/boudou/roguehelper/issues/new?template=bug_report.md).
+Not seen in the game yet: the four buttons in a row (version 0.6.9), the two rows (0.7.1), Ctrl + click, a weightstone (its name on the weapon is a guess until then), and what the game tells in combat with something on the weapon. A click right after another one can do nothing: the first is still being put on. If a button tells something else than your weapon carries, please [report it](https://github.com/boudou/roguehelper/issues/new?template=bug_report.md).
