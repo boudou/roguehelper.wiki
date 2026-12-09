@@ -42,6 +42,7 @@ flowchart LR
 | Macros tab | Writes the `RH ...` macros that fit your spells. | [Macros](Macros) |
 | Bars and keys tab | Proposes action buttons and keys, applies them when you ask. | [Bars and Keys](Bars-and-Keys) |
 | Poisons tab and four weapon buttons | A click puts a poison or a sharpening stone on a weapon: one button for each, on each hand. The mouseover names what the weapon carries. | [Poisons and Stones](Poisons-and-Stones) |
+| Aggro tab and a gauge on nameplates | A small bar beside an enemy's health bar: how close you can walk before it notices you and, in a group, your threat on it. | [Aggro Gauge](Aggro-Gauge) |
 
 ## What it does not do
 

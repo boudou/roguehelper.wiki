@@ -9,6 +9,7 @@
 - [Macros](Macros)
 - [Bars and Keys](Bars-and-Keys)
 - [Poisons and Stones](Poisons-and-Stones)
+- [Aggro Gauge](Aggro-Gauge)
 - [Display and Looks](Display-and-Looks)
 - [Two Talent Sets](Two-Talent-Sets)
 

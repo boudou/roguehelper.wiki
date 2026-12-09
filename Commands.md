@@ -2,8 +2,9 @@
 
 | Command | What it does |
 | --- | --- |
-| `/rh` | Opens the settings (Rotation, Display, Macros, Bars and keys, Poisons). The minimap button does the same. |
+| `/rh` | Opens the settings (Rotation, Display, Macros, Bars and keys, Poisons, Aggro). The minimap button does the same. |
 | `/rh poisons` | Opens the Poisons tab. |
+| `/rh aggro` | Opens the Aggro tab. `/rh aggro on` and `/rh aggro off` switch the [gauge on nameplates](Aggro-Gauge) on or off. |
 | `/rh macros` | Opens the Macros tab. |
 | `/rh bars`, `/rh keys` | Opens the Bars and keys tab. |
 | `/rh list` | Prints the current priority list to chat. |

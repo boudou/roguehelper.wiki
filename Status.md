@@ -1,10 +1,10 @@
 # Status
 
-What is checked, what was seen in the game, and what is still a guess. The version on `main` is 0.6.10; the [changelog](https://github.com/boudou/roguehelper/blob/main/CHANGELOG.md) has every version.
+What is checked, what was seen in the game, and what is still a guess. The newest version is 0.7.0; the [changelog](https://github.com/boudou/roguehelper/blob/main/CHANGELOG.md) has every version.
 
 ## Checked offline
 
-Every file parses and 90 tests pass against a model of the game. They cover the rotation for six builds, hidden ("secret") values, the timers, the fight lengths, the borders, the macros, the settings window and its looks, filling and restoring bars and keys, and the weapon buttons.
+Every file parses and 99 tests pass against a model of the game. They cover the rotation for six builds, hidden ("secret") values, the timers, the fight lengths, the borders, the macros, the settings window and its looks, filling and restoring bars and keys, and the weapon buttons.
 
 A test proves that the code does what the model of the game expects. It does not prove that the model is the game.
 
@@ -42,6 +42,7 @@ What is left is known and listed in [docs/REFERENCES.md](https://github.com/boud
 
 The full list is [docs/TESTING.md](https://github.com/boudou/roguehelper/blob/main/docs/TESTING.md). In short:
 
+- the [aggro gauge](Aggro-Gauge) on nameplates, all of it (0.7.0);
 - the four weapon buttons in a row and what each tells (0.6.9), Ctrl + click on one;
 - the tick for the game's setting on the "Bars and keys" tab;
 - the rename of an old macro, and the two "Put ... back" buttons;
