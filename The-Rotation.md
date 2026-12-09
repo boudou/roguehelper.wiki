@@ -30,7 +30,7 @@ Three rules are off until you tick them, because when to spend a cooldown is you
 
 ## Where the rules come from
 
-The list follows the rogue priority list of [WoWSims Forever](https://github.com/wowsims/forever), the open simulator for this game ([in the browser](https://www.wowsims.com/forever/rogue/dps/)). Thank you to its authors. One fight of each of the simulator's rogue presets is replayed through the helper's list; the counts and what differs on purpose are in the [README](https://github.com/boudou/roguehelper#status) and in [docs/REFERENCES.md](https://github.com/boudou/roguehelper/blob/main/docs/REFERENCES.md).
+The list follows the rogue priority list of [WoWSims Forever](https://github.com/wowsims/forever), the open simulator for this game ([in the browser](https://www.wowsims.com/forever/rogue/dps/)). Thank you to its authors. One fight of each of the simulator's rogue presets is replayed through the helper's list; the counts and what differs on purpose are on the [Status](Status) page and in [docs/REFERENCES.md](https://github.com/boudou/roguehelper/blob/main/docs/REFERENCES.md).
 
 The helper differs from the simulator in two ways. It leaves the cooldowns to you (Blade Flurry, Adrenaline Rush, Vanish, Preparation: each has a tick, all off at first). And it has rules for a target's last seconds, below.
 

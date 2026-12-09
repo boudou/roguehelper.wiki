@@ -13,7 +13,7 @@
 4. Start the game. On the character screen open the addon list and see that "Rogue Helper" is ticked.
 5. Log in on a rogue and type `/rh`. The title of the window says the version.
 
-The icon and the two weapon buttons start in the middle of the screen. Drag them where you want them (see [Display and Looks](Display-and-Looks)).
+The icon and the weapon buttons start in the middle of the screen. Drag them where you want them (see [Display and Looks](Display-and-Looks)).
 
 ## Update
 

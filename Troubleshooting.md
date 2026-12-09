@@ -27,7 +27,7 @@ Restart the game. The game reads the list of an addon's files only when it start
 ## The icon is gone
 
 - `/rh on`, in case the helper is switched off.
-- `/rh middle` puts the icon and the two weapon buttons back in the middle of the screen. Another addon's frame may be on top of them.
+- `/rh middle` puts the icon and the weapon buttons back in the middle of the screen. Another addon's frame may be on top of them.
 - On the Display tab: "Show the next-ability icon" must be ticked. With "Only in combat or stealth" ticked the icon is hidden the rest of the time.
 - Without a target that you can attack the helper has nothing to suggest.
 
@@ -81,6 +81,8 @@ Press "Fill the bars" once on each talent set. See [Two Talent Sets](Two-Talent-
 ## A weapon button does nothing
 
 - Hold the mouse over it. It lists what each click is set to and how many you carry. Red means the bags hold none; a red "!" on the button means the same.
+- A click right after another one can do nothing: the first item is still being put on. Wait for it and click again.
+- A red "none" on a stone button means no stone is on that weapon; the poison is on the button beside it. To have two buttons instead of four, untick "Show sharpening stones" on the Poisons tab.
 - In combat the game does not let the addon change the button. A choice changed in a fight counts when the fight is over.
 - A sharpening stone on a mace, or a weightstone on a sword, is refused by the game.
 

@@ -14,6 +14,7 @@
 
 **Reference**
 - [Commands](Commands)
+- [Status](Status)
 
 **Help**
 - [Troubleshooting](Troubleshooting)

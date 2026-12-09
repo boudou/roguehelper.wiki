@@ -15,7 +15,7 @@ The Display tab of the settings (`/rh`).
 | Minimap button | Shows or hides it. `/rh` always opens the settings. |
 | Icon size | |
 
-"Icon back to the middle" on the tab and `/rh middle` put the icon back in the middle of the screen. `/rh middle` moves the two weapon buttons too. Use it when one is lost under another addon's frame.
+"Icon back to the middle" on the tab and `/rh middle` put the icon back in the middle of the screen. `/rh middle` moves the weapon buttons too. Use it when one is lost under another addon's frame.
 
 ## The fight clock
 
@@ -23,7 +23,7 @@ It shows the addon's own numbers: `~13s` before the first attack (how long it ex
 
 ## Looks
 
-"Look" chooses how the icon, its texts, the two weapon buttons and the settings window are drawn.
+"Look" chooses how the icon, its texts, the weapon buttons and the settings window are drawn.
 
 | Look | The icon and the weapon buttons | The settings window |
 | --- | --- | --- |

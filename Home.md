@@ -41,7 +41,7 @@ flowchart LR
 | Display tab | The icon's size and place, the fight clock, the look. | [Display and Looks](Display-and-Looks) |
 | Macros tab | Writes the `RH ...` macros that fit your spells. | [Macros](Macros) |
 | Bars and keys tab | Proposes action buttons and keys, applies them when you ask. | [Bars and Keys](Bars-and-Keys) |
-| Poisons tab and two weapon buttons | A click puts a poison or a sharpening stone on a weapon. | [Poisons and Stones](Poisons-and-Stones) |
+| Poisons tab and four weapon buttons | A click puts a poison or a sharpening stone on a weapon: one button for each, on each hand. The mouseover names what the weapon carries. | [Poisons and Stones](Poisons-and-Stones) |
 
 ## What it does not do
 
@@ -54,4 +54,5 @@ flowchart LR
 
 - [Troubleshooting](Troubleshooting): the icon is gone, the window is unreadable, a macro says "differs".
 - [Commands](Commands): every `/rh` command.
+- [Status](Status): what is tested, what was seen in the game, what is still a guess.
 - [Report a bug](https://github.com/boudou/roguehelper/issues/new?template=bug_report.md) or [suggest something](https://github.com/boudou/roguehelper/issues/new?template=feature_request.md).
